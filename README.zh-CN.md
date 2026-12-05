@@ -49,10 +49,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/FFD6A5"><img src="https://cdn.simpleicons.org/git/F5A623" width="16" height="16" alt="Git"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFADAD"><img src="https://cdn.simpleicons.org/github/F78DA7" width="16" height="16" alt="GitHub"></picture>
 <br />
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/claude/FFADAD"><img src="https://cdn.simpleicons.org/claude/F78DA7" width="16" height="16" alt="Claude"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/claude/A0C4FF"><img src="https://cdn.simpleicons.org/claude/64B5F6" width="16" height="16" alt="Claude"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/gpt-purple-dark.svg"><img src="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/gpt-purple-light.svg" width="16" height="16" alt="GPT"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/muse-purple-dark.svg"><img src="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/muse-purple-light.svg" width="16" height="16" alt="Muse"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/googlegemini/FFADAD"><img src="https://cdn.simpleicons.org/googlegemini/F78DA7" width="16" height="16" alt="Gemini"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/googlegemini/A0C4FF"><img src="https://cdn.simpleicons.org/googlegemini/64B5F6" width="16" height="16" alt="Gemini"></picture>
 
 </div>
 
