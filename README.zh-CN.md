@@ -48,9 +48,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/android/FDFFB6"><img src="https://cdn.simpleicons.org/android/E6B800" width="16" height="16" alt="Android"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/FFD6A5"><img src="https://cdn.simpleicons.org/git/F5A623" width="16" height="16" alt="Git"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFADAD"><img src="https://cdn.simpleicons.org/github/F78DA7" width="16" height="16" alt="GitHub"></picture>
-
 <br />
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/anthropic/FFADAD"><img src="https://cdn.simpleicons.org/anthropic/F78DA7" width="16" height="16" alt="Claude"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/gpt-purple-dark.svg"><img src="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/gpt-purple-light.svg" width="16" height="16" alt="GPT"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/metaai/BDB2FF"><img src="https://cdn.simpleicons.org/metaai/BA68C8" width="16" height="16" alt="Muse"></picture>
