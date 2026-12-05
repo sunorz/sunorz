@@ -44,17 +44,6 @@ If my tools or websites have brought value to your daily workflow or saved you t
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Sunplace's GitHub stats](https://github-readme-stats.vercel.app/api?username=sunorz&show_icons=true&theme=dark&hide_border=true&count_private=false)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sunorz&layout=compact&theme=dark&hide_border=true)
-
-</div>
-
----
-
 ## 🚀 Projects
 
 ### [MicroX](https://github.com/sunorz/micro-twitter)
