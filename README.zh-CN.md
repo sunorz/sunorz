@@ -35,26 +35,26 @@
 
 <div align="center">
 
-<img src="https://cdn.simpleicons.org/go/white#gh-dark-mode-only" width="16" height="16" alt="Go" /><img src="https://cdn.simpleicons.org/go/111111#gh-light-mode-only" width="16" height="16" alt="Go" />
-<img src="https://cdn.simpleicons.org/python/white#gh-dark-mode-only" width="16" height="16" alt="Python" /><img src="https://cdn.simpleicons.org/python/111111#gh-light-mode-only" width="16" height="16" alt="Python" />
-<img src="https://cdn.simpleicons.org/javascript/white#gh-dark-mode-only" width="16" height="16" alt="JavaScript" /><img src="https://cdn.simpleicons.org/javascript/111111#gh-light-mode-only" width="16" height="16" alt="JavaScript" />
-<img src="https://cdn.simpleicons.org/nodedotjs/white#gh-dark-mode-only" width="16" height="16" alt="Node.js" /><img src="https://cdn.simpleicons.org/nodedotjs/111111#gh-light-mode-only" width="16" height="16" alt="Node.js" />
-<img src="https://cdn.simpleicons.org/cplusplus/white#gh-dark-mode-only" width="16" height="16" alt="C++" /><img src="https://cdn.simpleicons.org/cplusplus/111111#gh-light-mode-only" width="16" height="16" alt="C++" />
-<img src="https://cdn.simpleicons.org/html5/white#gh-dark-mode-only" width="16" height="16" alt="HTML" /><img src="https://cdn.simpleicons.org/html5/111111#gh-light-mode-only" width="16" height="16" alt="HTML" />
-<img src="https://cdn.simpleicons.org/css/white#gh-dark-mode-only" width="16" height="16" alt="CSS" /><img src="https://cdn.simpleicons.org/css/111111#gh-light-mode-only" width="16" height="16" alt="CSS" />
-<img src="https://cdn.simpleicons.org/hugo/white#gh-dark-mode-only" width="16" height="16" alt="Hugo" /><img src="https://cdn.simpleicons.org/hugo/111111#gh-light-mode-only" width="16" height="16" alt="Hugo" />
-<img src="https://cdn.simpleicons.org/docker/white#gh-dark-mode-only" width="16" height="16" alt="Docker" /><img src="https://cdn.simpleicons.org/docker/111111#gh-light-mode-only" width="16" height="16" alt="Docker" />
-<img src="https://cdn.simpleicons.org/linux/white#gh-dark-mode-only" width="16" height="16" alt="Linux" /><img src="https://cdn.simpleicons.org/linux/111111#gh-light-mode-only" width="16" height="16" alt="Linux" />
-<img src="https://cdn.simpleicons.org/android/white#gh-dark-mode-only" width="16" height="16" alt="Android" /><img src="https://cdn.simpleicons.org/android/111111#gh-light-mode-only" width="16" height="16" alt="Android" />
-<img src="https://cdn.simpleicons.org/git/white#gh-dark-mode-only" width="16" height="16" alt="Git" /><img src="https://cdn.simpleicons.org/git/111111#gh-light-mode-only" width="16" height="16" alt="Git" />
-<img src="https://cdn.simpleicons.org/github/white#gh-dark-mode-only" width="16" height="16" alt="GitHub" /><img src="https://cdn.simpleicons.org/github/111111#gh-light-mode-only" width="16" height="16" alt="GitHub" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/go/white"><img src="https://cdn.simpleicons.org/go/111111" width="16" height="16" alt="Go"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/white"><img src="https://cdn.simpleicons.org/python/111111" width="16" height="16" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/white"><img src="https://cdn.simpleicons.org/javascript/111111" width="16" height="16" alt="JavaScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nodedotjs/white"><img src="https://cdn.simpleicons.org/nodedotjs/111111" width="16" height="16" alt="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cplusplus/white"><img src="https://cdn.simpleicons.org/cplusplus/111111" width="16" height="16" alt="C++"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/html5/white"><img src="https://cdn.simpleicons.org/html5/111111" width="16" height="16" alt="HTML"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/css/white"><img src="https://cdn.simpleicons.org/css/111111" width="16" height="16" alt="CSS"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/hugo/white"><img src="https://cdn.simpleicons.org/hugo/111111" width="16" height="16" alt="Hugo"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/white"><img src="https://cdn.simpleicons.org/docker/111111" width="16" height="16" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/linux/white"><img src="https://cdn.simpleicons.org/linux/111111" width="16" height="16" alt="Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/android/white"><img src="https://cdn.simpleicons.org/android/111111" width="16" height="16" alt="Android"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/white"><img src="https://cdn.simpleicons.org/git/111111" width="16" height="16" alt="Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white"><img src="https://cdn.simpleicons.org/github/111111" width="16" height="16" alt="GitHub"></picture>
 
 <br />
 
-<img src="https://cdn.simpleicons.org/anthropic/white#gh-dark-mode-only" width="16" height="16" alt="Claude" /><img src="https://cdn.simpleicons.org/anthropic/111111#gh-light-mode-only" width="16" height="16" alt="Claude" />
-<img src="https://svgl.app/library/openai_dark.svg#gh-dark-mode-only" width="16" height="16" alt="GPT" /><img src="https://svgl.app/library/openai.svg#gh-light-mode-only" width="16" height="16" alt="GPT" />
-<img src="https://cdn.simpleicons.org/metaai/white#gh-dark-mode-only" width="16" height="16" alt="Muse" /><img src="https://cdn.simpleicons.org/metaai/111111#gh-light-mode-only" width="16" height="16" alt="Muse" />
-<img src="https://cdn.simpleicons.org/googlegemini/white#gh-dark-mode-only" width="16" height="16" alt="Gemini" /><img src="https://cdn.simpleicons.org/googlegemini/111111#gh-light-mode-only" width="16" height="16" alt="Gemini" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/anthropic/white"><img src="https://cdn.simpleicons.org/anthropic/111111" width="16" height="16" alt="Claude"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://svgl.app/library/openai_dark.svg"><img src="https://svgl.app/library/openai.svg" width="16" height="16" alt="GPT"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/metaai/white"><img src="https://cdn.simpleicons.org/metaai/111111" width="16" height="16" alt="Muse"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/googlegemini/white"><img src="https://cdn.simpleicons.org/googlegemini/111111" width="16" height="16" alt="Gemini"></picture>
 
 </div>
 
