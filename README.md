@@ -18,8 +18,8 @@ If my tools or websites have brought value to your daily workflow or saved you t
 
 **Independent developer · building small tools for the open web**
 
-[![Blog](https://img.shields.io/badge/Blog-kkii.org-24292f?style=flat-square)](https://kkii.org)
-[![MicroX](https://img.shields.io/badge/MicroX-High--end_Trash-24292f?style=flat-square)](https://microx.kkii.org)
+[![Works Navigation I](https://img.shields.io/badge/Works_Navigation_I-kkii.org-24292f?style=flat-square)](https://kkii.org)
+[![Works Navigation II](https://img.shields.io/badge/Works_Navigation_II-kkii.site-24292f?style=flat-square)](https://kkii.site)
 
 </div>
 
