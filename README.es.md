@@ -51,7 +51,7 @@ Si mis herramientas o sitios web te han resultado útiles en tu día a día, pue
 <br />
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/claude/FFADAD"><img src="https://cdn.simpleicons.org/claude/F78DA7" width="16" height="16" alt="Claude"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/gpt-purple-dark.svg"><img src="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/gpt-purple-light.svg" width="16" height="16" alt="GPT"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/metaai/BDB2FF"><img src="https://cdn.simpleicons.org/metaai/BA68C8" width="16" height="16" alt="Muse"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/muse-purple-dark.svg"><img src="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/muse-purple-light.svg" width="16" height="16" alt="Muse"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/googlegemini/FFADAD"><img src="https://cdn.simpleicons.org/googlegemini/F78DA7" width="16" height="16" alt="Gemini"></picture>
 
 </div>
