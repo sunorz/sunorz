@@ -24,8 +24,8 @@ Si mes outils ou mes sites web vous ont été utiles au quotidien ou vous ont fa
 
 **Développeuse indépendante · je crée de petits outils pour le web ouvert**
 
-[![Works Navigation I](https://img.shields.io/badge/Works_Navigation_I-kkii.org-24292f?style=flat-square)](https://kkii.org)
-[![Works Navigation II](https://img.shields.io/badge/Works_Navigation_II-kkii.site-24292f?style=flat-square)](https://kkii.site)
+[![Works Navigation I](https://img.shields.io/badge/Navigation_des_%C5%93uvres_I-kkii.org-24292f?style=flat-square)](https://kkii.org)
+[![Works Navigation II](https://img.shields.io/badge/Navigation_des_%C5%93uvres_II-kkii.site-24292f?style=flat-square)](https://kkii.site)
 
 </div>
 
@@ -62,55 +62,55 @@ Si mes outils ou mes sites web vous ont été utiles au quotidien ou vous ont fa
 
 ### [MicroX](https://github.com/sunorz/micro-twitter)
 
-[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](https://microx.kkii.org) [![Coding Method](https://img.shields.io/badge/Coding_Method-Multi_AIs-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Info](https://img.shields.io/badge/Status-Info-4f7cac?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](https://microx.kkii.org) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Plusieurs_IA-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Info](https://img.shields.io/badge/Statut-Info-4f7cac?style=flat-square&labelColor=24292f)](#)
 
 Un microblog personnel léger, sans base de données, et un flux de statuts alimenté par le stockage de fichiers, avec médias riches et contrôles de confidentialité.
 
 ### [Night Sky](https://github.com/sunorz/NightSky)
 
-[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](https://x.kkii.org) [![Coding Method](https://img.shields.io/badge/Coding_Method-Muse_AI-a8a86a?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Status-Active-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](https://x.kkii.org) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Muse_AI-a8a86a?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Statut-Actif-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
 Un simulateur dynamique de ciel nocturne en 2D, avec des étoiles procédurales, des phases de lune et des planètes interactives.
 
 ### [CN ShiftCal](https://github.com/sunorz/calendar)
 
-[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](https://kkii.org/assets/calendar.html) [![Android](https://img.shields.io/badge/Platform-Android-475569?style=flat-square&logo=android&logoColor=white&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/Coding_Method-Google_AI_Studio-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Status-Active-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](https://kkii.org/assets/calendar.html) [![Android](https://img.shields.io/badge/Plateforme-Android-475569?style=flat-square&logo=android&logoColor=white&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Google_AI_Studio-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Statut-Actif-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
 Un calendrier Android léger, sans publicité et open source, avec les jours fériés officiels et locaux chinois, un mode senior, des widgets d'écran d'accueil et une prise en charge bilingue.
 
 ### [File Type Icons Pack](https://github.com/sunorz/FileType_Icons_Pack)
 
-[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/Coding_Method-Manual-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Status-Active-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Manuel-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Statut-Actif-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
 Référencez le fichier d'icônes SVG dans la page web.
 
 ### [HTML Examples Lab](https://github.com/sunorz/demo)
 
-[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/demo) [![Coding Method](https://img.shields.io/badge/Coding_Method-Manual-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Status-Active-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/demo) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Manuel-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Statut-Actif-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
 Une collection d'effets interactifs CSS et JavaScript fondamentaux, sans IA, et de démos de développement web à des fins pédagogiques.
 
 ### [Bulk Email System](https://github.com/sunorz/mail-system)
 
-[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/Coding_Method-Manual-5b6b82?style=flat-square&labelColor=24292f)](#) [![Archived](https://img.shields.io/badge/Status-Archived-8b8f99?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Manuel-5b6b82?style=flat-square&labelColor=24292f)](#) [![Archived](https://img.shields.io/badge/Statut-Archiv%C3%A9-8b8f99?style=flat-square&labelColor=24292f)](#)
 
 Un système de messagerie PHP léger et un outil de gestion de la clientèle, avec catégorisation par groupes, envoi d'e-mails en masse, authentification MD5 et utilitaires de chiffrement des mots de passe.
 
 ### [Cloud Drive](https://github.com/sunorz/cloud_files)
 
-[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/Coding_Method-Manual-5b6b82?style=flat-square&labelColor=24292f)](#) [![Archived](https://img.shields.io/badge/Status-Archived-8b8f99?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Manuel-5b6b82?style=flat-square&labelColor=24292f)](#) [![Archived](https://img.shields.io/badge/Statut-Archiv%C3%A9-8b8f99?style=flat-square&labelColor=24292f)](#)
 
 Un système léger de stockage cloud privé et de partage de fichiers en PHP et MySQL, avec accès sécurisé par code de partage.
 
 ### [Excel Toolkit](https://github.com/sunorz/exceltoolkit)
 
-[![Windows](https://img.shields.io/badge/Platform-Windows-475569?style=flat-square&labelColor=24292f&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xIDFoMTAuNXYxMC41SDF6TTEyLjUgMUgyM3YxMC41SDEyLjV6TTEgMTIuNWgxMC41VjIzSDF6TTEyLjUgMTIuNUgyM1YyM0gxMi41eiIvPjwvc3ZnPg%3D%3D)](#) [![Coding Method](https://img.shields.io/badge/Coding_Method-Google_AI_Studio-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Archived](https://img.shields.io/badge/Status-Archived-8b8f99?style=flat-square&labelColor=24292f)](#)
+[![Windows](https://img.shields.io/badge/Plateforme-Windows-475569?style=flat-square&labelColor=24292f&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xIDFoMTAuNXYxMC41SDF6TTEyLjUgMUgyM3YxMC41SDEyLjV6TTEgMTIuNWgxMC41VjIzSDF6TTEyLjUgMTIuNUgyM1YyM0gxMi41eiIvPjwvc3ZnPg%3D%3D)](#) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Google_AI_Studio-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Archived](https://img.shields.io/badge/Statut-Archiv%C3%A9-8b8f99?style=flat-square&labelColor=24292f)](#)
 
 Un utilitaire Windows léger en C++ qui ajoute des filigranes visibles et invisibles aux feuilles de calcul pour prévenir les fuites de données.
 
 ### [Lijun Website](https://github.com/sunorz/lijun)
 
-[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/Coding_Method-Manual-5b6b82?style=flat-square&labelColor=24292f)](#) [![Archived](https://img.shields.io/badge/Status-Archived-8b8f99?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Manuel-5b6b82?style=flat-square&labelColor=24292f)](#) [![Archived](https://img.shields.io/badge/Statut-Archiv%C3%A9-8b8f99?style=flat-square&labelColor=24292f)](#)
 
 Code source d'un site web hérité en ASP.NET et MS-SQL, avec une page d'accueil promotionnelle, une galerie photo, un système de commentaires local et un catalogue de produits. Pour référence uniquement.
 
