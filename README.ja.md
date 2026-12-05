@@ -36,18 +36,21 @@
 <div align="center">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/go/FFADAD"><img src="https://cdn.simpleicons.org/go/F78DA7" width="16" height="16" alt="Go"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/FFD6A5"><img src="https://cdn.simpleicons.org/python/F5A623" width="16" height="16" alt="Python"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/FDFFB6"><img src="https://cdn.simpleicons.org/javascript/E6B800" width="16" height="16" alt="JavaScript"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nodedotjs/CAFFBF"><img src="https://cdn.simpleicons.org/nodedotjs/66BB6A" width="16" height="16" alt="Node.js"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cplusplus/9BF6FF"><img src="https://cdn.simpleicons.org/cplusplus/4DD0E1" width="16" height="16" alt="C++"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/html5/A0C4FF"><img src="https://cdn.simpleicons.org/html5/64B5F6" width="16" height="16" alt="HTML"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/css/BDB2FF"><img src="https://cdn.simpleicons.org/css/BA68C8" width="16" height="16" alt="CSS"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/hugo/A0C4FF"><img src="https://cdn.simpleicons.org/hugo/64B5F6" width="16" height="16" alt="Hugo"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/9BF6FF"><img src="https://cdn.simpleicons.org/docker/4DD0E1" width="16" height="16" alt="Docker"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/linux/CAFFBF"><img src="https://cdn.simpleicons.org/linux/66BB6A" width="16" height="16" alt="Linux"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/android/FDFFB6"><img src="https://cdn.simpleicons.org/android/E6B800" width="16" height="16" alt="Android"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/FFD6A5"><img src="https://cdn.simpleicons.org/git/F5A623" width="16" height="16" alt="Git"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFADAD"><img src="https://cdn.simpleicons.org/github/F78DA7" width="16" height="16" alt="GitHub"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/FFD0A6"><img src="https://cdn.simpleicons.org/python/F5A236" width="16" height="16" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/FEF3B1"><img src="https://cdn.simpleicons.org/javascript/EAB30A" width="16" height="16" alt="JavaScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nodedotjs/E0FFBB"><img src="https://cdn.simpleicons.org/nodedotjs/9DBA3D" width="16" height="16" alt="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cplusplus/B6FBDA"><img src="https://cdn.simpleicons.org/cplusplus/5BC49D" width="16" height="16" alt="C++"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/html5/9CE8FF"><img src="https://cdn.simpleicons.org/html5/54C8E7" width="16" height="16" alt="HTML"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/css/A4C1FF"><img src="https://cdn.simpleicons.org/css/70AAEF" width="16" height="16" alt="CSS"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/hugo/BDB2FF"><img src="https://cdn.simpleicons.org/hugo/BA68C8" width="16" height="16" alt="Hugo"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/BDB2FF"><img src="https://cdn.simpleicons.org/docker/BA68C8" width="16" height="16" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/linux/A4C1FF"><img src="https://cdn.simpleicons.org/linux/70AAEF" width="16" height="16" alt="Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/android/9CE8FF"><img src="https://cdn.simpleicons.org/android/54C8E7" width="16" height="16" alt="Android"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/B6FBDA"><img src="https://cdn.simpleicons.org/git/5BC49D" width="16" height="16" alt="Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/E0FFBB"><img src="https://cdn.simpleicons.org/github/9DBA3D" width="16" height="16" alt="GitHub"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/vscode-yellow-dark.svg"><img src="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/vscode-yellow-light.svg" width="16" height="16" alt="VS Code"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/markdown/FFD0A6"><img src="https://cdn.simpleicons.org/markdown/F5A236" width="16" height="16" alt="Markdown"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/latex/FFADAD"><img src="https://cdn.simpleicons.org/latex/F78DA7" width="16" height="16" alt="LaTeX"></picture>
 <br />
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/claude/A0C4FF"><img src="https://cdn.simpleicons.org/claude/64B5F6" width="16" height="16" alt="Claude"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/gpt-purple-dark.svg"><img src="https://raw.githubusercontent.com/sunorz/sunorz/main/icons/gpt-purple-light.svg" width="16" height="16" alt="GPT"></picture>
