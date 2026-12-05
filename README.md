@@ -1,3 +1,11 @@
+<div align="center">
+
+[English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [العربية](README.ar.md)
+
+</div>
+
+---
+
 ## ☕ Support
 
 <div align="center">
@@ -29,16 +37,25 @@ If my tools or websites have brought value to your daily workflow or saved you t
 
 <div align="center">
 
-![Go](https://skillicons.dev/icons?i=go)
-![Python](https://skillicons.dev/icons?i=py)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![Hugo](https://skillicons.dev/icons?i=hugo)
-![Docker](https://skillicons.dev/icons?i=docker)
-![Linux](https://skillicons.dev/icons?i=linux)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
+<img src="https://cdn.simpleicons.org/go/white#gh-dark-mode-only" width="16" height="16" alt="Go" /><img src="https://cdn.simpleicons.org/go/111111#gh-light-mode-only" width="16" height="16" alt="Go" />
+<img src="https://cdn.simpleicons.org/python/white#gh-dark-mode-only" width="16" height="16" alt="Python" /><img src="https://cdn.simpleicons.org/python/111111#gh-light-mode-only" width="16" height="16" alt="Python" />
+<img src="https://cdn.simpleicons.org/javascript/white#gh-dark-mode-only" width="16" height="16" alt="JavaScript" /><img src="https://cdn.simpleicons.org/javascript/111111#gh-light-mode-only" width="16" height="16" alt="JavaScript" />
+<img src="https://cdn.simpleicons.org/cplusplus/white#gh-dark-mode-only" width="16" height="16" alt="C++" /><img src="https://cdn.simpleicons.org/cplusplus/111111#gh-light-mode-only" width="16" height="16" alt="C++" />
+<img src="https://cdn.simpleicons.org/html5/white#gh-dark-mode-only" width="16" height="16" alt="HTML" /><img src="https://cdn.simpleicons.org/html5/111111#gh-light-mode-only" width="16" height="16" alt="HTML" />
+<img src="https://cdn.simpleicons.org/css/white#gh-dark-mode-only" width="16" height="16" alt="CSS" /><img src="https://cdn.simpleicons.org/css/111111#gh-light-mode-only" width="16" height="16" alt="CSS" />
+<img src="https://cdn.simpleicons.org/hugo/white#gh-dark-mode-only" width="16" height="16" alt="Hugo" /><img src="https://cdn.simpleicons.org/hugo/111111#gh-light-mode-only" width="16" height="16" alt="Hugo" />
+<img src="https://cdn.simpleicons.org/docker/white#gh-dark-mode-only" width="16" height="16" alt="Docker" /><img src="https://cdn.simpleicons.org/docker/111111#gh-light-mode-only" width="16" height="16" alt="Docker" />
+<img src="https://cdn.simpleicons.org/linux/white#gh-dark-mode-only" width="16" height="16" alt="Linux" /><img src="https://cdn.simpleicons.org/linux/111111#gh-light-mode-only" width="16" height="16" alt="Linux" />
+<img src="https://cdn.simpleicons.org/android/white#gh-dark-mode-only" width="16" height="16" alt="Android" /><img src="https://cdn.simpleicons.org/android/111111#gh-light-mode-only" width="16" height="16" alt="Android" />
+<img src="https://cdn.simpleicons.org/git/white#gh-dark-mode-only" width="16" height="16" alt="Git" /><img src="https://cdn.simpleicons.org/git/111111#gh-light-mode-only" width="16" height="16" alt="Git" />
+<img src="https://cdn.simpleicons.org/github/white#gh-dark-mode-only" width="16" height="16" alt="GitHub" /><img src="https://cdn.simpleicons.org/github/111111#gh-light-mode-only" width="16" height="16" alt="GitHub" />
+
+<br />
+
+<img src="https://cdn.simpleicons.org/anthropic/white#gh-dark-mode-only" width="16" height="16" alt="Claude" /><img src="https://cdn.simpleicons.org/anthropic/111111#gh-light-mode-only" width="16" height="16" alt="Claude" />
+<img src="https://svgl.app/library/openai_dark.svg#gh-dark-mode-only" width="16" height="16" alt="GPT" /><img src="https://svgl.app/library/openai.svg#gh-light-mode-only" width="16" height="16" alt="GPT" />
+<img src="https://cdn.simpleicons.org/metaai/white#gh-dark-mode-only" width="16" height="16" alt="Muse" /><img src="https://cdn.simpleicons.org/metaai/111111#gh-light-mode-only" width="16" height="16" alt="Muse" />
+<img src="https://cdn.simpleicons.org/googlegemini/white#gh-dark-mode-only" width="16" height="16" alt="Gemini" /><img src="https://cdn.simpleicons.org/googlegemini/111111#gh-light-mode-only" width="16" height="16" alt="Gemini" />
 
 </div>
 
