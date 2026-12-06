@@ -136,7 +136,9 @@ AI を使わない、基礎的な CSS と JavaScript のインタラクティブ
 - [Kindle 英語版](https://www.amazon.com/dp/B0GX3B1DML) · [英語ペーパーバック版](https://www.amazon.com/dp/B0GXGN84RJ)
 - [中国語版](https://www.amazon.com/dp/B0GX313SX2)
 
-Gumroad でも販売中：[中国語版](https://sunplace.gumroad.com/l/bmdjij) · [英語版](https://sunplace.gumroad.com/l/zwtumx) · [最初の 49 話を買い切り（中国語版）](https://sunplace.gumroad.com/l/LazaroJefe) / [最初の 49 話を買い切り（英語版）](https://sunplace.gumroad.com/l/LazaroJefe_en)
+### 《失眠小故事》 / Sleepless Short Stories
+
+- [中国語版](https://sunplace.gumroad.com/l/bmdjij) · [英語版](https://sunplace.gumroad.com/l/zwtumx) · [最初の 49 話を買い切り（中国語版）](https://sunplace.gumroad.com/l/LazaroJefe) / [最初の 49 話を買い切り（英語版）](https://sunplace.gumroad.com/l/LazaroJefe_en)
 
 ---
 

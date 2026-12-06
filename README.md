@@ -138,7 +138,9 @@ A legacy ASP.NET and MS-SQL website source code featuring a promotional homepage
 - [Kindle 英文版](https://www.amazon.com/dp/B0GX3B1DML) · [英文平装版](https://www.amazon.com/dp/B0GXGN84RJ)
 - [中文版](https://www.amazon.com/dp/B0GX313SX2)
 
-Also on Gumroad: [中文版](https://sunplace.gumroad.com/l/bmdjij) · [English](https://sunplace.gumroad.com/l/zwtumx) · [一次买断前 49 篇](https://sunplace.gumroad.com/l/LazaroJefe) / [Buy the first 49 stories outright](https://sunplace.gumroad.com/l/LazaroJefe_en)
+### 《失眠小故事》 / Sleepless Short Stories
+
+- [中文版](https://sunplace.gumroad.com/l/bmdjij) · [English](https://sunplace.gumroad.com/l/zwtumx) · [一次买断前 49 篇](https://sunplace.gumroad.com/l/LazaroJefe) / [Buy the first 49 stories outright](https://sunplace.gumroad.com/l/LazaroJefe_en)
 
 ---
 
