@@ -128,17 +128,21 @@
 
 ### 《沉沉的語錄II: 不予人證》 / A Collection of Soliloquies II
 
-- [Kindle 英文版](https://www.amazon.com/dp/B0HHHKND4S)
-- [中文版](https://www.amazon.com/dp/B0HFBRVY53)
+- Kindle: [英文版](https://www.amazon.com/dp/B0HHHKND4S) · [中文版](https://www.amazon.com/dp/B0HFBRVY53)
 
 ### 《沉沉的語錄: 自救說明書》 / A Collection of Soliloquies
 
-- [Kindle 英文版](https://www.amazon.com/dp/B0GX3B1DML) · [英文平装版](https://www.amazon.com/dp/B0GXGN84RJ)
-- [中文版](https://www.amazon.com/dp/B0GX313SX2)
+- Kindle: [英文版](https://www.amazon.com/dp/B0GX3B1DML) · [中文版](https://www.amazon.com/dp/B0GX313SX2)
+- Paperback: [英文版](https://www.amazon.com/dp/B0GXGN84RJ)
 
 ### 《失眠小故事》 / Sleepless Short Stories
 
-- [中文版](https://sunplace.gumroad.com/l/bmdjij) · [英文版](https://sunplace.gumroad.com/l/zwtumx) · [一次买断前 49 篇](https://sunplace.gumroad.com/l/LazaroJefe) / [一次买断前 49 篇（英文版）](https://sunplace.gumroad.com/l/LazaroJefe_en)
+- Kindle: [中文版](https://www.amazon.com/dp/B0HSJ4KHDP) · [英文版](https://www.amazon.com/dp/B0HSK7ZXJH)
+- Gumroad: [中文版](https://sunplace.gumroad.com/l/bmdjij) · [英文版](https://sunplace.gumroad.com/l/zwtumx)
+
+### 《詩歌精選》
+
+- Kindle: [中文版](https://www.amazon.com/dp/B0GX2S21G9)
 
 ---
 

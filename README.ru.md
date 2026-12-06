@@ -130,17 +130,21 @@
 
 ### 《沉沉的語錄II: 不予人證》 / A Collection of Soliloquies II
 
-- [Kindle на английском](https://www.amazon.com/dp/B0HHHKND4S)
-- [На китайском](https://www.amazon.com/dp/B0HFBRVY53)
+- Kindle: [На английском](https://www.amazon.com/dp/B0HHHKND4S) · [На китайском](https://www.amazon.com/dp/B0HFBRVY53)
 
 ### 《沉沉的語錄: 自救說明書》 / A Collection of Soliloquies
 
-- [Kindle на английском](https://www.amazon.com/dp/B0GX3B1DML) · [Печатное издание на английском](https://www.amazon.com/dp/B0GXGN84RJ)
-- [На китайском](https://www.amazon.com/dp/B0GX313SX2)
+- Kindle: [На английском](https://www.amazon.com/dp/B0GX3B1DML) · [На китайском](https://www.amazon.com/dp/B0GX313SX2)
+- Paperback: [На английском](https://www.amazon.com/dp/B0GXGN84RJ)
 
 ### 《失眠小故事》 / Sleepless Short Stories
 
-- [На китайском](https://sunplace.gumroad.com/l/bmdjij) · [На английском](https://sunplace.gumroad.com/l/zwtumx) · [Купить первые 49 историй](https://sunplace.gumroad.com/l/LazaroJefe) / [Купить первые 49 историй](https://sunplace.gumroad.com/l/LazaroJefe_en)
+- Kindle: [На китайском](https://www.amazon.com/dp/B0HSJ4KHDP) · [На английском](https://www.amazon.com/dp/B0HSK7ZXJH)
+- Gumroad: [На китайском](https://sunplace.gumroad.com/l/bmdjij) · [На английском](https://sunplace.gumroad.com/l/zwtumx)
+
+### 《詩歌精選》
+
+- Kindle: [На китайском](https://www.amazon.com/dp/B0GX2S21G9)
 
 ---
 

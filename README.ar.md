@@ -128,17 +128,21 @@
 
 ### 《沉沉的語錄II: 不予人證》 / A Collection of Soliloquies II
 
-- [نسخة Kindle الإنجليزية](https://www.amazon.com/dp/B0HHHKND4S)
-- [النسخة الصينية](https://www.amazon.com/dp/B0HFBRVY53)
+- Kindle: [الإنجليزية](https://www.amazon.com/dp/B0HHHKND4S) · [الصينية](https://www.amazon.com/dp/B0HFBRVY53)
 
 ### 《沉沉的語錄: 自救說明書》 / A Collection of Soliloquies
 
-- [نسخة Kindle الإنجليزية](https://www.amazon.com/dp/B0GX3B1DML) · [النسخة الورقية الإنجليزية](https://www.amazon.com/dp/B0GXGN84RJ)
-- [النسخة الصينية](https://www.amazon.com/dp/B0GX313SX2)
+- Kindle: [الإنجليزية](https://www.amazon.com/dp/B0GX3B1DML) · [الصينية](https://www.amazon.com/dp/B0GX313SX2)
+- Paperback: [الإنجليزية](https://www.amazon.com/dp/B0GXGN84RJ)
 
 ### 《失眠小故事》 / Sleepless Short Stories
 
-- [النسخة الصينية](https://sunplace.gumroad.com/l/bmdjij) · [النسخة الإنجليزية](https://sunplace.gumroad.com/l/zwtumx) · [شراء أول 49 قصة دفعة واحدة (الصينية)](https://sunplace.gumroad.com/l/LazaroJefe) · [شراء أول 49 قصة دفعة واحدة (الإنجليزية)](https://sunplace.gumroad.com/l/LazaroJefe_en)
+- Kindle: [الصينية](https://www.amazon.com/dp/B0HSJ4KHDP) · [الإنجليزية](https://www.amazon.com/dp/B0HSK7ZXJH)
+- Gumroad: [الصينية](https://sunplace.gumroad.com/l/bmdjij) · [الإنجليزية](https://sunplace.gumroad.com/l/zwtumx)
+
+### 《詩歌精選》
+
+- Kindle: [الصينية](https://www.amazon.com/dp/B0GX2S21G9)
 
 ---
 
