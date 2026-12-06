@@ -128,17 +128,21 @@ Código fuente heredado de un sitio web en ASP.NET y MS-SQL con página principa
 
 ### 《沉沉的語錄II: 不予人證》 / A Collection of Soliloquies II
 
-- [Kindle en inglés](https://www.amazon.com/dp/B0HHHKND4S)
-- [Edición en chino](https://www.amazon.com/dp/B0HFBRVY53)
+- Kindle: [en inglés](https://www.amazon.com/dp/B0HHHKND4S) · [en chino](https://www.amazon.com/dp/B0HFBRVY53)
 
 ### 《沉沉的語錄: 自救說明書》 / A Collection of Soliloquies
 
-- [Kindle en inglés](https://www.amazon.com/dp/B0GX3B1DML) · [Edición en inglés en rústica](https://www.amazon.com/dp/B0GXGN84RJ)
-- [Edición en chino](https://www.amazon.com/dp/B0GX313SX2)
+- Kindle: [en inglés](https://www.amazon.com/dp/B0GX3B1DML) · [en chino](https://www.amazon.com/dp/B0GX313SX2)
+- Paperback: [en inglés](https://www.amazon.com/dp/B0GXGN84RJ)
 
 ### 《失眠小故事》 / Sleepless Short Stories
 
-- [Edición en chino](https://sunplace.gumroad.com/l/bmdjij) · [Edición en inglés](https://sunplace.gumroad.com/l/zwtumx) · [Compra los primeros 49 relatos de una vez](https://sunplace.gumroad.com/l/LazaroJefe) / [Compra los primeros 49 relatos de una vez](https://sunplace.gumroad.com/l/LazaroJefe_en)
+- Kindle: [en chino](https://www.amazon.com/dp/B0HSJ4KHDP) · [en inglés](https://www.amazon.com/dp/B0HSK7ZXJH)
+- Gumroad: [en chino](https://sunplace.gumroad.com/l/bmdjij) · [en inglés](https://sunplace.gumroad.com/l/zwtumx)
+
+### 《詩歌精選》
+
+- Kindle: [en chino](https://www.amazon.com/dp/B0GX2S21G9)
 
 ---
 
