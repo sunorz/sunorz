@@ -136,7 +136,9 @@ Code source d'un site web hérité en ASP.NET et MS-SQL, avec une page d'accueil
 - [Édition anglaise Kindle](https://www.amazon.com/dp/B0GX3B1DML) · [Édition anglaise brochée](https://www.amazon.com/dp/B0GXGN84RJ)
 - [Édition chinoise](https://www.amazon.com/dp/B0GX313SX2)
 
-Aussi sur Gumroad : [Édition chinoise](https://sunplace.gumroad.com/l/bmdjij) · [Édition anglaise](https://sunplace.gumroad.com/l/zwtumx) · [Acheter les 49 premières histoires en une fois](https://sunplace.gumroad.com/l/LazaroJefe) / [Acheter les 49 premières histoires en une fois](https://sunplace.gumroad.com/l/LazaroJefe_en)
+### 《失眠小故事》 / Sleepless Short Stories
+
+- [Édition chinoise](https://sunplace.gumroad.com/l/bmdjij) · [Édition anglaise](https://sunplace.gumroad.com/l/zwtumx) · [Acheter les 49 premières histoires en une fois](https://sunplace.gumroad.com/l/LazaroJefe) / [Acheter les 49 premières histoires en une fois](https://sunplace.gumroad.com/l/LazaroJefe_en)
 
 ---
 

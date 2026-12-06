@@ -138,7 +138,9 @@
 - [Kindle на английском](https://www.amazon.com/dp/B0GX3B1DML) · [Печатное издание на английском](https://www.amazon.com/dp/B0GXGN84RJ)
 - [На китайском](https://www.amazon.com/dp/B0GX313SX2)
 
-Также на Gumroad: [На китайском](https://sunplace.gumroad.com/l/bmdjij) · [На английском](https://sunplace.gumroad.com/l/zwtumx) · [Купить первые 49 историй](https://sunplace.gumroad.com/l/LazaroJefe) / [Купить первые 49 историй](https://sunplace.gumroad.com/l/LazaroJefe_en)
+### 《失眠小故事》 / Sleepless Short Stories
+
+- [На китайском](https://sunplace.gumroad.com/l/bmdjij) · [На английском](https://sunplace.gumroad.com/l/zwtumx) · [Купить первые 49 историй](https://sunplace.gumroad.com/l/LazaroJefe) / [Купить первые 49 историй](https://sunplace.gumroad.com/l/LazaroJefe_en)
 
 ---
 

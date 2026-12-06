@@ -136,7 +136,9 @@
 - [نسخة Kindle الإنجليزية](https://www.amazon.com/dp/B0GX3B1DML) · [النسخة الورقية الإنجليزية](https://www.amazon.com/dp/B0GXGN84RJ)
 - [النسخة الصينية](https://www.amazon.com/dp/B0GX313SX2)
 
-متوفر أيضًا على Gumroad: [النسخة الصينية](https://sunplace.gumroad.com/l/bmdjij) · [النسخة الإنجليزية](https://sunplace.gumroad.com/l/zwtumx) · [شراء أول 49 قصة دفعة واحدة (الصينية)](https://sunplace.gumroad.com/l/LazaroJefe) · [شراء أول 49 قصة دفعة واحدة (الإنجليزية)](https://sunplace.gumroad.com/l/LazaroJefe_en)
+### 《失眠小故事》 / Sleepless Short Stories
+
+- [النسخة الصينية](https://sunplace.gumroad.com/l/bmdjij) · [النسخة الإنجليزية](https://sunplace.gumroad.com/l/zwtumx) · [شراء أول 49 قصة دفعة واحدة (الصينية)](https://sunplace.gumroad.com/l/LazaroJefe) · [شراء أول 49 قصة دفعة واحدة (الإنجليزية)](https://sunplace.gumroad.com/l/LazaroJefe_en)
 
 ---
 
