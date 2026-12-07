@@ -43,8 +43,9 @@ Si mes outils ou mes sites web vous ont été utiles au quotidien ou vous ont fa
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/html5/CAFFBF"><img src="https://cdn.simpleicons.org/html5/66BB6A" width="16" height="16" alt="HTML"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/css/AEFAE5"><img src="https://cdn.simpleicons.org/css/57C8B1" width="16" height="16" alt="CSS"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/hugo/9CECFF"><img src="https://cdn.simpleicons.org/hugo/52CBE5" width="16" height="16" alt="Hugo"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/9FCEFF"><img src="https://cdn.simpleicons.org/docker/5FBAF2" width="16" height="16" alt="Docker"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/linux/ACBDFF"><img src="https://cdn.simpleicons.org/linux/8696E4" width="16" height="16" alt="Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/wordpress/9FCEFF"><img src="https://cdn.simpleicons.org/wordpress/5FBAF2" width="16" height="16" alt="WordPress"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/ACBDFF"><img src="https://cdn.simpleicons.org/docker/8696E4" width="16" height="16" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/linux/BDB2FF"><img src="https://cdn.simpleicons.org/linux/BA68C8" width="16" height="16" alt="Linux"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/android/BDB2FF"><img src="https://cdn.simpleicons.org/android/BA68C8" width="16" height="16" alt="Android"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/ACBDFF"><img src="https://cdn.simpleicons.org/git/8696E4" width="16" height="16" alt="Git"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/9FCEFF"><img src="https://cdn.simpleicons.org/github/5FBAF2" width="16" height="16" alt="GitHub"></picture>
