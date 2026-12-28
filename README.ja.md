@@ -86,17 +86,17 @@
 
 軽量・広告なし・オープンソースの Android カレンダー。中国の公式祝日と地方の祝日、シニアモード、ホーム画面ウィジェット、日中 2 言語対応を搭載。
 
-### [File Type Icons Pack](https://github.com/sunorz/FileType_Icons_Pack)
+### [Take Care of the Moon](https://github.com/sunorz/toys)
 
-[![Web](https://img.shields.io/badge/%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0-%E3%82%A6%E3%82%A7%E3%83%96-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E6%96%B9%E6%B3%95-%E6%89%8B%E5%8B%95-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9-%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0-%E3%82%A6%E3%82%A7%E3%83%96-475569?style=flat-square&labelColor=24292f)](https://kkii.site/moon.html) [![Coding Method](https://img.shields.io/badge/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E6%96%B9%E6%B3%95-Multi_AIs-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9-%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-ウェブページで SVG アイコンファイルを参照できます。
+ブラウザで遊べるポケットサイズのフィジェット玩具。水の中で月を押したり、こすったり、回したり。玉の文玩テーマも。目標もスコアもなし。
 
-### [HTML Examples Lab](https://github.com/sunorz/demo)
+### [AI Audio Studio](https://github.com/sunorz/ai-audio-studio)
 
-[![Web](https://img.shields.io/badge/%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0-%E3%82%A6%E3%82%A7%E3%83%96-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/demo) [![Coding Method](https://img.shields.io/badge/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E6%96%B9%E6%B3%95-%E6%89%8B%E5%8B%95-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9-%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0-%E3%82%A6%E3%82%A7%E3%83%96-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/ai-audio-studio/) [![Coding Method](https://img.shields.io/badge/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E6%96%B9%E6%B3%95-Google_AI_Studio-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9-%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-AI を使わない、基礎的な CSS と JavaScript のインタラクティブ効果やウェブ開発デモのコレクション。教育目的で作成。
+ブラウザで無料の中国語ナレーション。Kokoro TTS をローカル実行、登録も API キーも不要。複数キャラクターのタイムラインと WAV 書き出しに対応。
 
 ### [Bulk Email System](https://github.com/sunorz/mail-system)
 
@@ -152,5 +152,6 @@ AI を使わない、基礎的な CSS と JavaScript のインタラクティブ
 | --- |
 | `QVK9AN` |
 | `K13VSB` |
+| `SQWIM7` |
 
 48 時間以内に交換してください：Muse アプリ → 設定 → Redeem token、または muse.ai → 設定 → 一般 → 使用量 → Redeem invite code。

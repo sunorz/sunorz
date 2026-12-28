@@ -88,17 +88,17 @@ A dynamic 2D night sky simulator with procedural stars, moon phases, and interac
 
 Lightweight, ad-free, and open-source Android calendar featuring Chinese official and local holidays, senior mode, home screen widgets, and dual language support.
 
-### [File Type Icons Pack](https://github.com/sunorz/FileType_Icons_Pack)
+### [Take Care of the Moon](https://github.com/sunorz/toys)
 
-[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/Coding_Method-Manual-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Status-Active-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](https://kkii.site/moon.html) [![Coding Method](https://img.shields.io/badge/Coding_Method-Multi_AIs-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Status-Active-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-Reference the SVG icon file in the web page.
+A pocket fidget toy in your browser: press, rub and spin the Moon in water — plus a jade wenwan theme. No goals, no score.
 
-### [HTML Examples Lab](https://github.com/sunorz/demo)
+### [AI Audio Studio](https://github.com/sunorz/ai-audio-studio)
 
-[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/demo) [![Coding Method](https://img.shields.io/badge/Coding_Method-Manual-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Status-Active-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Platform-Web-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/ai-audio-studio/) [![Coding Method](https://img.shields.io/badge/Coding_Method-Google_AI_Studio-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Status-Active-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-A collection of non-AI, foundational CSS and JavaScript interactive effects and web development demos for teaching purposes.
+Free Chinese voiceover in your browser with Kokoro TTS — no sign-up, no API key, multi-character timeline and WAV export.
 
 ### [Bulk Email System](https://github.com/sunorz/mail-system)
 
@@ -154,5 +154,6 @@ A legacy ASP.NET and MS-SQL website source code featuring a promotional homepage
 | --- |
 | `QVK9AN` |
 | `K13VSB` |
+| `SQWIM7` |
 
 Redeem within 48 hours: Muse App → Settings → Redeem token, or muse.ai → Settings → General → Usage → Redeem invite code.

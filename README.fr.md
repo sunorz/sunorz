@@ -86,17 +86,17 @@ Un simulateur dynamique de ciel nocturne en 2D, avec des étoiles procédurales,
 
 Un calendrier Android léger, sans publicité et open source, avec les jours fériés officiels et locaux chinois, un mode senior, des widgets d'écran d'accueil et une prise en charge bilingue.
 
-### [File Type Icons Pack](https://github.com/sunorz/FileType_Icons_Pack)
+### [Take Care of the Moon](https://github.com/sunorz/toys)
 
-[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Manuel-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Statut-Actif-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](https://kkii.site/moon.html) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Multi_AIs-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Statut-Actif-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-Référencez le fichier d'icônes SVG dans la page web.
+Un jouet anti-stress de poche dans votre navigateur : pressez, frottez et faites tourner la Lune dans l'eau, avec un thème jade wenwan. Ni objectif, ni score.
 
-### [HTML Examples Lab](https://github.com/sunorz/demo)
+### [AI Audio Studio](https://github.com/sunorz/ai-audio-studio)
 
-[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/demo) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Manuel-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Statut-Actif-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/Plateforme-Web-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/ai-audio-studio/) [![Coding Method](https://img.shields.io/badge/M%C3%A9thode_de_codage-Google_AI_Studio-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/Statut-Actif-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-Une collection d'effets interactifs CSS et JavaScript fondamentaux, sans IA, et de démos de développement web à des fins pédagogiques.
+Voix off chinoise gratuite dans votre navigateur avec Kokoro TTS : sans inscription ni clé API, timeline multivoix et export WAV.
 
 ### [Bulk Email System](https://github.com/sunorz/mail-system)
 
@@ -152,5 +152,6 @@ Code source d'un site web hérité en ASP.NET et MS-SQL, avec une page d'accueil
 | --- |
 | `QVK9AN` |
 | `K13VSB` |
+| `SQWIM7` |
 
 À utiliser dans les 48 heures : application Muse → Réglages → Redeem token, ou muse.ai → Réglages → Général → Utilisation → Redeem invite code.

@@ -86,17 +86,17 @@
 
 تقويم أندرويد خفيف ومفتوح المصدر وبلا إعلانات، يضم العطلات الرسمية والمحلية الصينية، ووضع كبار السن، وأدوات الشاشة الرئيسية، ودعمًا ثنائي اللغة.
 
-### [File Type Icons Pack](https://github.com/sunorz/FileType_Icons_Pack)
+### [Take Care of the Moon](https://github.com/sunorz/toys)
 
-[![Web](https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D9%88%D9%8A%D8%A8-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%8A%D8%AF%D9%88%D9%8A-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D9%86%D8%B4%D8%B7-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D9%88%D9%8A%D8%A8-475569?style=flat-square&labelColor=24292f)](https://kkii.site/moon.html) [![Coding Method](https://img.shields.io/badge/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-Multi_AIs-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D9%86%D8%B4%D8%B7-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-ارجع إلى ملف أيقونات SVG في صفحة الويب.
+لعبة تخفيف توتر صغيرة في متصفحك: اضغط القمر وافركه وأدره في الماء، مع سمة اليشم ونوان. بلا أهداف ولا نقاط.
 
-### [HTML Examples Lab](https://github.com/sunorz/demo)
+### [AI Audio Studio](https://github.com/sunorz/ai-audio-studio)
 
-[![Web](https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D9%88%D9%8A%D8%A8-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/demo) [![Coding Method](https://img.shields.io/badge/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%8A%D8%AF%D9%88%D9%8A-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D9%86%D8%B4%D8%B7-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D9%88%D9%8A%D8%A8-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/ai-audio-studio/) [![Coding Method](https://img.shields.io/badge/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-Google_AI_Studio-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D9%86%D8%B4%D8%B7-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-مجموعة من العروض التوضيحية التعليمية لتأثيرات CSS وجافاسكريبت التفاعلية الأساسية وتطوير الويب، دون استخدام الذكاء الاصطناعي.
+تعليق صوتي صيني مجاني في متصفحك باستخدام Kokoro TTS — دون تسجيل أو مفتاح API، مع خط زمني متعدد الشخصيات وتصدير WAV.
 
 ### [Bulk Email System](https://github.com/sunorz/mail-system)
 
@@ -152,5 +152,6 @@
 | --- |
 | `QVK9AN` |
 | `K13VSB` |
+| `SQWIM7` |
 
 استبدِل الرمز خلال 48 ساعة: تطبيق Muse ← الإعدادات ← استرداد الرمز، أو موقع muse.ai ← الإعدادات ← عام ← الاستخدام ← استرداد رمز الدعوة.

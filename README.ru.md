@@ -88,17 +88,17 @@
 
 Лёгкий, без рекламы и с открытым исходным кодом календарь для Android с официальными и местными китайскими праздниками, режимом для пожилых, виджетами на главном экране и поддержкой двух языков.
 
-### [File Type Icons Pack](https://github.com/sunorz/FileType_Icons_Pack)
+### [Take Care of the Moon](https://github.com/sunorz/toys)
 
-[![Web](https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-%D0%92%D0%B5%D0%B1-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%92%D1%80%D1%83%D1%87%D0%BD%D1%83%D1%8E-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%90%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-%D0%92%D0%B5%D0%B1-475569?style=flat-square&labelColor=24292f)](https://kkii.site/moon.html) [![Coding Method](https://img.shields.io/badge/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-Multi_AIs-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%90%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-Подключайте SVG-файл иконок на веб-странице.
+Карманная игрушка-антистресс в браузере: нажимайте, трите и крутите Луну в воде — плюс тема нефритового вэньваня. Без целей и очков.
 
-### [HTML Examples Lab](https://github.com/sunorz/demo)
+### [AI Audio Studio](https://github.com/sunorz/ai-audio-studio)
 
-[![Web](https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-%D0%92%D0%B5%D0%B1-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/demo) [![Coding Method](https://img.shields.io/badge/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%92%D1%80%D1%83%D1%87%D0%BD%D1%83%D1%8E-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%90%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-%D0%92%D0%B5%D0%B1-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/ai-audio-studio/) [![Coding Method](https://img.shields.io/badge/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-Google_AI_Studio-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%90%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-Коллекция базовых интерактивных эффектов на CSS и JavaScript без использования ИИ, а также демонстраций веб-разработки в учебных целях.
+Бесплатная китайская озвучка в браузере на Kokoro TTS — без регистрации и API-ключа, с многоголосой шкалой времени и экспортом WAV.
 
 ### [Bulk Email System](https://github.com/sunorz/mail-system)
 
@@ -154,5 +154,6 @@
 | --- |
 | `QVK9AN` |
 | `K13VSB` |
+| `SQWIM7` |
 
 Активируйте в течение 48 часов: в приложении Muse перейдите в Настройки → Redeem token, или на muse.ai перейдите в Настройки → Общие → Использование → Redeem invite code.

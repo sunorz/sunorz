@@ -86,17 +86,17 @@
 
 轻量、无广告的开源安卓日历，支持中国法定与地方节假日、长辈模式、桌面小部件与双语。
 
-### [File Type Icons Pack](https://github.com/sunorz/FileType_Icons_Pack)
+### [Take Care of the Moon](https://github.com/sunorz/toys)
 
-[![Web](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-%E7%BD%91%E9%A1%B5-475569?style=flat-square&labelColor=24292f)](#) [![Coding Method](https://img.shields.io/badge/%E7%BC%96%E7%A0%81%E6%96%B9%E5%BC%8F-%E6%89%8B%E5%8A%A8-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E6%B4%BB%E8%B7%83-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-%E7%BD%91%E9%A1%B5-475569?style=flat-square&labelColor=24292f)](https://kkii.site/moon.html) [![Coding Method](https://img.shields.io/badge/%E7%BC%96%E7%A0%81%E6%96%B9%E5%BC%8F-Multi_AIs-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E6%B4%BB%E8%B7%83-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-在网页中引用 SVG 图标文件。
+浏览器里的解压小玩具：按它、搓它、转它，看月亮沉进水里再弹回来，还有文玩玉石主题。没有目标、没有分数。
 
-### [HTML Examples Lab](https://github.com/sunorz/demo)
+### [AI Audio Studio](https://github.com/sunorz/ai-audio-studio)
 
-[![Web](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-%E7%BD%91%E9%A1%B5-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/demo) [![Coding Method](https://img.shields.io/badge/%E7%BC%96%E7%A0%81%E6%96%B9%E5%BC%8F-%E6%89%8B%E5%8A%A8-5b6b82?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E6%B4%BB%E8%B7%83-3f8f6b?style=flat-square&labelColor=24292f)](#)
+[![Web](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-%E7%BD%91%E9%A1%B5-475569?style=flat-square&labelColor=24292f)](https://sunorz.github.io/ai-audio-studio/) [![Coding Method](https://img.shields.io/badge/%E7%BC%96%E7%A0%81%E6%96%B9%E5%BC%8F-Google_AI_Studio-7c6aa8?style=flat-square&labelColor=24292f)](#) [![Active](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E6%B4%BB%E8%B7%83-3f8f6b?style=flat-square&labelColor=24292f)](#)
 
-一组非 AI 的基础 CSS 与 JavaScript 交互效果及网页开发教学示例。
+浏览器里免费中文配音，Kokoro 本地合成，不用注册、不用填 API Key，支持多角色时间线与 WAV 导出。
 
 ### [Bulk Email System](https://github.com/sunorz/mail-system)
 
@@ -152,5 +152,6 @@
 | --- |
 | `QVK9AN` |
 | `K13VSB` |
+| `SQWIM7` |
 
 请在 48 小时内兑换：Muse App → 设置 → Redeem token，或 muse.ai → 设置 → 通用 → 用量 → Redeem invite code。
