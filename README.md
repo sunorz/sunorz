@@ -10,9 +10,7 @@
 
 <div align="center">
 
-If my tools or websites have brought value to your daily workflow or saved you time, you can support my independent development by buying me a coffee.
-
-如果我的工具或网站对你的日常有所帮助，欢迎通过下方的独立赞助页面支持我的持续开发：
+If my tools or websites have brought value to your daily workflow or saved you time, you can support my independent development by buying me a coffee via the donation page below:
 
 👉 **[https://blog.kkii.org/donate](https://blog.kkii.org/donate)**
 
@@ -130,21 +128,21 @@ A legacy ASP.NET and MS-SQL website source code featuring a promotional homepage
 
 ### 《沉沉的語錄II: 不予人證》 / A Collection of Soliloquies II
 
-- Kindle: [English](https://www.amazon.com/dp/B0HHHKND4S) · [中文版](https://www.amazon.com/dp/B0HFBRVY53)
+- Kindle: [English](https://www.amazon.com/dp/B0HHHKND4S) · [Chinese](https://www.amazon.com/dp/B0HFBRVY53)
 
 ### 《沉沉的語錄: 自救說明書》 / A Collection of Soliloquies
 
-- Kindle: [English](https://www.amazon.com/dp/B0GX3B1DML) · [中文版](https://www.amazon.com/dp/B0GX313SX2)
+- Kindle: [English](https://www.amazon.com/dp/B0GX3B1DML) · [Chinese](https://www.amazon.com/dp/B0GX313SX2)
 - Paperback: [English](https://www.amazon.com/dp/B0GXGN84RJ)
 
 ### 《失眠小故事》 / Sleepless Short Stories
 
-- Kindle: [中文版](https://www.amazon.com/dp/B0HSJ4KHDP) · [English](https://www.amazon.com/dp/B0HSK7ZXJH)
-- Gumroad: [中文版](https://sunplace.gumroad.com/l/bmdjij) · [English](https://sunplace.gumroad.com/l/zwtumx)
+- Kindle: [Chinese](https://www.amazon.com/dp/B0HSJ4KHDP) · [English](https://www.amazon.com/dp/B0HSK7ZXJH)
+- Gumroad: [Chinese](https://sunplace.gumroad.com/l/bmdjij) · [English](https://sunplace.gumroad.com/l/zwtumx)
 
 ### 《詩歌精選》
 
-- Kindle: [中文版](https://www.amazon.com/dp/B0GX2S21G9)
+- Kindle: [Chinese](https://www.amazon.com/dp/B0GX2S21G9)
 
 ---
 
